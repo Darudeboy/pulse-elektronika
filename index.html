@@ -1,0 +1,41 @@
+<!doctype html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ПУЛЬС · Электроника</title><style>*{box-sizing:border-box}html{background:#e8e4da}body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 34%,#f7f3ea,#ddd6c9)}
+.device{position:relative;width:min(97vw,1100px,calc(96dvh * 1000 / 570));aspect-ratio:1000/570;container-type:inline-size}
+.shell,canvas{display:block;position:absolute;inset:0;width:100%;height:100%}.shell{pointer-events:none;filter:drop-shadow(0 1cqw 1.3cqw #51412f3b)}canvas{touch-action:none;outline:none}
+.service{position:absolute;inset:0;pointer-events:none}.service button{position:absolute;width:12%;height:11%;transform:translate(-50%,-50%);border:0;background:none;color:#373126;display:grid;justify-items:center;align-content:center;gap:.45cqw;padding:0;cursor:pointer;font:800 clamp(7px,1.33cqw,15px)/1 Arial,sans-serif;pointer-events:auto;touch-action:manipulation}
+.service button:before{content:"";width:64%;height:2.9cqw;border:.19cqw solid #74271e;border-radius:999px;background:linear-gradient(#ffab96 0%,#ed6150 31%,#cf342b 67%,#9f281f);box-shadow:0 .25cqw .38cqw #64513d55,inset 0 .11cqw .12cqw #fff1d2a0}
+.service button:active:before{background:linear-gradient(#a92c24,#e45444);box-shadow:inset 0 .22cqw .3cqw #67241c80}
+.service button:focus-visible,canvas:focus-visible{outline:2px solid #114ca0;outline-offset:1px}
+[data-service=A],[data-service=B]{left:10.9%}[data-service=reset],[data-service=best]{left:89.1%}[data-service=A],[data-service=reset]{top:17.2%}[data-service=B],[data-service=best]{top:29.2%}
+</style></head><body><main class="device" aria-label="ПУЛЬС · Электроника">
+<svg class="shell" viewBox="0 0 1000 570" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="red" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f76a59"/><stop offset=".24" stop-color="#b92d25"/><stop offset=".8" stop-color="#8f201e"/><stop offset="1" stop-color="#631e18"/></linearGradient>
+<linearGradient id="plastic" x2="0" y2="1"><stop stop-color="#f7f0dd"/><stop offset=".55" stop-color="#eae1cb"/><stop offset="1" stop-color="#d8cbb1"/></linearGradient>
+<linearGradient id="bezel" x2="0" y2="1"><stop stop-color="#fff8e9"/><stop offset=".28" stop-color="#e9ddc4"/><stop offset="1" stop-color="#a4977c"/></linearGradient>
+<linearGradient id="inset" x2="0" y2="1"><stop stop-color="#9d9076"/><stop offset=".2" stop-color="#d4c8ae"/><stop offset="1" stop-color="#fbf4df"/></linearGradient>
+<radialGradient id="cap" cx=".39" cy=".23" r=".75"><stop stop-color="#ff7362"/><stop offset=".34" stop-color="#ea4334"/><stop offset=".75" stop-color="#c8201a"/><stop offset="1" stop-color="#8d1b19"/></radialGradient>
+<g id="button-seat"><circle cy="3" r="42" fill="#766451" opacity=".37"/><circle r="40" fill="#514237"/></g><g id="button-cap"><circle cy="-1" r="36" fill="url(#cap)" stroke="#782019" stroke-width="2"/><path d="M-25 -14a28 28 0 0 1 43-9" fill="none" stroke="#ffb5a4" stroke-width="2.6" opacity=".58" stroke-linecap="round"/></g>
+</defs>
+<rect x="11" y="12" width="978" height="551" rx="39" fill="#6a5441" opacity=".34"/>
+<rect x="8" y="6" width="984" height="551" rx="38" fill="url(#red)" stroke="#652621" stroke-width="2"/>
+<rect x="13" y="11" width="974" height="539" rx="34" fill="none" stroke="#f8a18e" stroke-width="2" opacity=".7"/>
+<rect x="22" y="20" width="956" height="523" rx="28" fill="url(#plastic)" stroke="#a27c5a" stroke-width="2"/>
+<rect x="27" y="25" width="946" height="511" rx="24" fill="none" stroke="#fff9e9" stroke-width="1.5" opacity=".65"/>
+<rect x="172" y="62" width="656" height="446" rx="20" fill="#74664d" opacity=".21"/>
+<rect x="172" y="57" width="656" height="444" rx="20" fill="url(#bezel)" stroke="#f8efda" stroke-width="2"/>
+<rect x="185" y="68" width="630" height="418" rx="15" fill="url(#inset)" stroke="#bcae91" stroke-width="1.1"/>
+<path d="M195 98q0-12 12-12h173m240 0h173q12 0 12 12M203 466h134m326 0h134" fill="none" stroke="#796f58" stroke-width="1.4" opacity=".53"/>
+<rect x="200" y="99" width="600" height="354" rx="10" fill="#252922" stroke="#6d6854" stroke-width="2"/>
+<rect x="205" y="104" width="590" height="344" rx="5" fill="#bdc89d"/>
+<g fill="#114ca0" font-family="Arial,sans-serif" font-weight="800" text-anchor="middle">
+<path d="M451 83l5 4 9-9m-4-3a8 8 0 1 0 0 15" fill="none" stroke="#114ca0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><text x="514" y="89" font-size="20" letter-spacing="3.8">ПУЛЬС</text></g>
+<text x="500" y="479" fill="#3c372d" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="800" letter-spacing="3.5">ЭЛЕКТРОНИКА</text>
+<g fill="#39362b">
+<path d="m51 312 30 9-17 16z M51 519l30-9-17-16z M949 312l-30 9 17 16z M949 519l-30-9 17-16z"/>
+<g transform="translate(109 360)"><use href="#button-seat"/><g data-lane-cap="0" transform-origin="0 0"><use href="#button-cap"/></g></g><g transform="translate(109 473)"><use href="#button-seat"/><g data-lane-cap="1" transform-origin="0 0"><use href="#button-cap"/></g></g><g transform="translate(891 360)"><use href="#button-seat"/><g data-lane-cap="2" transform-origin="0 0"><use href="#button-cap"/></g></g><g transform="translate(891 473)"><use href="#button-seat"/><g data-lane-cap="3" transform-origin="0 0"><use href="#button-cap"/></g></g>
+</g></svg>
+<canvas id="game" width="1000" height="570" tabindex="0" aria-label="Игровой экран"></canvas>
+<nav class="service" aria-label="Режимы игры">
+<button data-service="A">Игра А</button><button data-service="B">Игра Б</button><button data-service="reset">Сброс</button><button data-service="best">Рекорд</button>
+</nav>
+</main><script type="module" src="/src/main.ts"></script></body></html>
