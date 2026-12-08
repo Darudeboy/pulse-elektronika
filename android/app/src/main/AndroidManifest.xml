@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="io.github.darudeboy.pulseelectronika.preview">
+    <application android:allowBackup="false" android:label="ПУЛЬС · Электроника 2.4"
+        android:icon="@drawable/ic_pulse" android:theme="@style/PulseTheme"
+        android:enableOnBackInvokedCallback="false" android:usesCleartextTraffic="false" android:supportsRtl="true">
+        <activity android:name="io.github.darudeboy.pulseelectronika.GameActivity" android:exported="true"
+            android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize"
+            android:screenOrientation="sensorLandscape">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
